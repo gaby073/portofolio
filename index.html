@@ -22,17 +22,10 @@
             }
           },
           animation: {
-            blob: "blob 7s infinite",
             float: "float 6s ease-in-out infinite",
             floatReverse: "floatReverse 5s ease-in-out infinite",
           },
           keyframes: {
-            blob: {
-              "0%": { transform: "translate(0px, 0px) scale(1)" },
-              "33%": { transform: "translate(30px, -50px) scale(1.1)" },
-              "66%": { transform: "translate(-20px, 20px) scale(0.9)" },
-              "100%": { transform: "translate(0px, 0px) scale(1)" },
-            },
             float: {
               "0%, 100%": { transform: "translateY(0)" },
               "50%": { transform: "translateY(-20px)" },
@@ -46,10 +39,6 @@
       }
     }
   </script>
-  <style>
-    .animation-delay-2000 { animation-delay: 2s; }
-    .animation-delay-4000 { animation-delay: 4s; }
-  </style>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -73,13 +62,6 @@
       </nav>
     </div>
   </header>
-
-  <!-- Background Blobs -->
-  <div class="fixed inset-0 overflow-hidden pointer-events-none z-[-1]">
-    <div class="absolute top-[-10%] left-[-10%] w-96 h-96 bg-blue-500/20 rounded-full mix-blend-screen filter blur-[100px] animate-blob"></div>
-    <div class="absolute top-[20%] right-[-10%] w-96 h-96 bg-purple-500/20 rounded-full mix-blend-screen filter blur-[100px] animate-blob animation-delay-2000"></div>
-    <div class="absolute bottom-[-20%] left-[20%] w-96 h-96 bg-blue-600/20 rounded-full mix-blend-screen filter blur-[100px] animate-blob animation-delay-4000"></div>
-  </div>
 
   <section class="hero min-h-screen flex items-center pt-20" id="home">
     <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
@@ -133,7 +115,7 @@
           <div class="absolute bottom-10 -right-6 bg-slate-800 p-3 rounded-xl border border-slate-700 shadow-lg animate-float z-20 text-yellow-400 text-2xl flex items-center justify-center w-14 h-14" style="animation-delay: 1s;">
             <i class="fab fa-js"></i>
           </div>
-          <div class="absolute top-20 -right-4 bg-slate-800 p-3 rounded-xl border border-slate-700 shadow-lg animate-floatReverse z-20 text-purple-400 text-2xl flex items-center justify-center w-14 h-14" style="animation-delay: 2s;">
+          <div class="absolute top-20 -right-4 bg-slate-800 p-3 rounded-xl border border-slate-700 shadow-lg animate-floatReverse z-20 text-pink-400 text-2xl flex items-center justify-center w-14 h-14" style="animation-delay: 2s;">
             <i class="fab fa-figma"></i>
           </div>
         </div>
@@ -147,7 +129,6 @@
       <div class="flex justify-center items-center">
         <div class="about-img relative w-72 h-72 md:w-80 md:h-80 rounded-full overflow-hidden shadow-2xl border-4 border-slate-800 group bg-slate-800/50">
           <img src="img/gaby24.png" alt="Working" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700" />
-          <div class="absolute inset-0 bg-gradient-to-t from-slate-900/60 to-transparent opacity-60"></div>
         </div>
       </div>
       
@@ -241,10 +222,10 @@
 
 
   <section id="skills" class="py-24 text-slate-300">
-    <div class="container mx-auto px-6 max-w-5xl">
+    <div class="container mx-auto px-6">
       <div class="text-center mb-12">
         <h2 class="text-3xl md:text-4xl font-bold text-white mb-4" data-id="Keahlian &lt;span class=&quot;text-white&quot;&gt;Saya&lt;/span&gt;">My <span class="text-white">Skills</span></h2>
-        <div class="w-20 h-1 bg-gradient-to-r from-blue-500 to-purple-500 mx-auto rounded-full mb-6"></div>
+        <div class="w-20 h-1 bg-amber-400 mx-auto rounded-full mb-6"></div>
         <p class="text-slate-400" data-id="Teknologi dan kemampuan yang saya gunakan untuk membangun aplikasi.">The technologies and abilities I use to build applications.</p>
       </div>
 
@@ -257,7 +238,7 @@
           <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-800/60 border border-slate-700/70 text-sm text-slate-200 hover:border-blue-500/50 hover:-translate-y-0.5 transition-all duration-200"><i class="fas fa-n text-white"></i>Next.js</span>
           <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-800/60 border border-slate-700/70 text-sm text-slate-200 hover:border-blue-500/50 hover:-translate-y-0.5 transition-all duration-200"><i class="fab fa-laravel text-red-500"></i>Laravel</span>
           <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-800/60 border border-slate-700/70 text-sm text-slate-200 hover:border-blue-500/50 hover:-translate-y-0.5 transition-all duration-200"><i class="fas fa-database text-sky-400"></i>MySQL</span>
-          <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-800/60 border border-slate-700/70 text-sm text-slate-200 hover:border-blue-500/50 hover:-translate-y-0.5 transition-all duration-200"><i class="fas fa-database text-indigo-400"></i>PostgreSQL</span>
+          <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-800/60 border border-slate-700/70 text-sm text-slate-200 hover:border-blue-500/50 hover:-translate-y-0.5 transition-all duration-200"><i class="fas fa-database text-blue-400"></i>PostgreSQL</span>
           <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-800/60 border border-slate-700/70 text-sm text-slate-200 hover:border-blue-500/50 hover:-translate-y-0.5 transition-all duration-200"><i class="fas fa-wind text-teal-300"></i>Tailwind CSS</span>
           <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-800/60 border border-slate-700/70 text-sm text-slate-200 hover:border-blue-500/50 hover:-translate-y-0.5 transition-all duration-200"><i class="fas fa-mobile-screen text-sky-400"></i>Flutter</span>
           <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-800/60 border border-slate-700/70 text-sm text-slate-200 hover:border-blue-500/50 hover:-translate-y-0.5 transition-all duration-200"><i class="fab fa-figma text-pink-400"></i>Figma</span>
@@ -265,7 +246,7 @@
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-        <div class="bg-slate-800/40 backdrop-blur-sm border border-slate-700/60 rounded-2xl p-6 md:p-7">
+        <div class="bg-slate-800/40 border border-slate-700/60 rounded-2xl p-6 md:p-7">
           <div class="flex items-center gap-3 mb-5">
             <div class="w-10 h-10 rounded-xl bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-blue-400">
               <i class="fas fa-laptop-code"></i>
@@ -300,32 +281,32 @@
           </ul>
         </div>
 
-        <div class="bg-slate-800/40 backdrop-blur-sm border border-slate-700/60 rounded-2xl p-6 md:p-7">
+        <div class="bg-slate-800/40 border border-slate-700/60 rounded-2xl p-6 md:p-7">
           <div class="flex items-center gap-3 mb-5">
-            <div class="w-10 h-10 rounded-xl bg-purple-500/10 border border-purple-500/20 flex items-center justify-center text-purple-400">
+            <div class="w-10 h-10 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-400">
               <i class="fas fa-user-group"></i>
             </div>
             <h3 class="text-lg font-bold text-white" data-id="Soft Skills">Soft Skills</h3>
           </div>
           <ul class="space-y-2.5">
-            <li class="flex items-center gap-3 px-4 py-3 rounded-xl bg-slate-900/40 border border-slate-700/40 hover:border-purple-500/40 transition-colors">
-              <i class="fas fa-users text-purple-400 w-5 text-center shrink-0"></i>
+            <li class="flex items-center gap-3 px-4 py-3 rounded-xl bg-slate-900/40 border border-slate-700/40 hover:border-amber-500/40 transition-colors">
+              <i class="fas fa-users text-amber-400 w-5 text-center shrink-0"></i>
               <span class="text-slate-300 text-sm" data-id="Kerja Sama Tim">Team Collaboration</span>
             </li>
-            <li class="flex items-center gap-3 px-4 py-3 rounded-xl bg-slate-900/40 border border-slate-700/40 hover:border-purple-500/40 transition-colors">
-              <i class="fas fa-chart-line text-purple-400 w-5 text-center shrink-0"></i>
+            <li class="flex items-center gap-3 px-4 py-3 rounded-xl bg-slate-900/40 border border-slate-700/40 hover:border-amber-500/40 transition-colors">
+              <i class="fas fa-chart-line text-amber-400 w-5 text-center shrink-0"></i>
               <span class="text-slate-300 text-sm" data-id="Kemampuan Analitis">Analytical Skills</span>
             </li>
-            <li class="flex items-center gap-3 px-4 py-3 rounded-xl bg-slate-900/40 border border-slate-700/40 hover:border-purple-500/40 transition-colors">
-              <i class="fas fa-clock text-purple-400 w-5 text-center shrink-0"></i>
+            <li class="flex items-center gap-3 px-4 py-3 rounded-xl bg-slate-900/40 border border-slate-700/40 hover:border-amber-500/40 transition-colors">
+              <i class="fas fa-clock text-amber-400 w-5 text-center shrink-0"></i>
               <span class="text-slate-300 text-sm" data-id="Manajemen Waktu">Time Management</span>
             </li>
-            <li class="flex items-center gap-3 px-4 py-3 rounded-xl bg-slate-900/40 border border-slate-700/40 hover:border-purple-500/40 transition-colors">
-              <i class="fas fa-comments text-purple-400 w-5 text-center shrink-0"></i>
+            <li class="flex items-center gap-3 px-4 py-3 rounded-xl bg-slate-900/40 border border-slate-700/40 hover:border-amber-500/40 transition-colors">
+              <i class="fas fa-comments text-amber-400 w-5 text-center shrink-0"></i>
               <span class="text-slate-300 text-sm" data-id="Kemampuan Komunikasi">Communication Skills</span>
             </li>
-            <li class="flex items-center gap-3 px-4 py-3 rounded-xl bg-slate-900/40 border border-slate-700/40 hover:border-purple-500/40 transition-colors">
-              <i class="fas fa-puzzle-piece text-purple-400 w-5 text-center shrink-0"></i>
+            <li class="flex items-center gap-3 px-4 py-3 rounded-xl bg-slate-900/40 border border-slate-700/40 hover:border-amber-500/40 transition-colors">
+              <i class="fas fa-puzzle-piece text-amber-400 w-5 text-center shrink-0"></i>
               <span class="text-slate-300 text-sm" data-id="Pemecahan Masalah">Problem Solving</span>
             </li>
           </ul>
@@ -338,26 +319,26 @@
        EXPERIENCE SECTION (Timeline + Organizations grid)
   =============================================== -->
   <section id="experience" class="py-24 text-slate-300 relative">
-    <div class="container mx-auto px-6 max-w-5xl">
+    <div class="container mx-auto px-6">
       <div class="text-center mb-14">
         <h2 class="text-3xl md:text-4xl font-bold text-white mb-4" data-id="&lt;span class=&quot;text-white&quot;&gt;Pengalaman&lt;/span&gt; Saya">My <span class="text-white">Experience</span></h2>
-        <div class="w-20 h-1 bg-gradient-to-r from-blue-500 to-purple-500 mx-auto rounded-full"></div>
+        <div class="w-20 h-1 bg-amber-400 mx-auto rounded-full"></div>
       </div>
 
       <div class="flex items-center gap-3 mb-8">
         <i class="fas fa-briefcase text-blue-400"></i>
         <h3 class="text-sm font-semibold uppercase tracking-[0.18em] text-slate-300" data-id="Pengalaman Profesional">Professional Experience</h3>
-        <div class="flex-1 h-px bg-gradient-to-r from-slate-700 to-transparent"></div>
+        <div class="flex-1 h-px bg-slate-700/60"></div>
       </div>
 
       <div class="relative space-y-6 mb-16">
         <!-- Timeline axis -->
-        <div class="absolute left-[14px] md:left-[18px] top-2 bottom-2 w-0.5 bg-gradient-to-b from-blue-500/60 via-slate-700 to-transparent"></div>
+        <div class="absolute left-[14px] md:left-[18px] top-2 bottom-2 w-0.5 bg-slate-700"></div>
 
         <!-- PT UMC Karya Sehat Managemen -->
         <div class="relative pl-10 md:pl-14 group">
-          <span class="absolute left-[7px] md:left-[11px] top-8 w-4 h-4 rounded-full bg-emerald-400 shadow-[0_0_0_4px_rgba(52,211,153,0.15)] ring-4 ring-slate-900"></span>
-          <div class="bg-slate-800/40 backdrop-blur-sm border border-slate-700/60 rounded-2xl p-6 md:p-7 group-hover:border-blue-500/40 transition-colors duration-300">
+          <span class="absolute left-[7px] md:left-[11px] top-8 w-4 h-4 rounded-full bg-blue-400 ring-4 ring-slate-900"></span>
+          <div class="bg-slate-800/40 border border-slate-700/60 rounded-2xl p-6 md:p-7 group-hover:border-blue-500/40 transition-colors duration-300">
             <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3 mb-5">
               <div class="flex items-start gap-4">
                 <div class="w-11 h-11 rounded-xl bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-blue-400 shrink-0">
@@ -366,12 +347,11 @@
                 <div>
                   <div class="flex flex-wrap items-center gap-2">
                     <h3 class="text-lg md:text-xl font-bold text-white leading-snug">PT UMC Karya Sehat Managemen</h3>
-                  <span class="inline-flex items-center gap-1.5 text-[11px] font-semibold text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 rounded-full px-2 py-0.5"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span><span data-id="Saat ini">Current</span></span>
                   </div>
                   <p class="text-blue-400 text-sm font-medium mt-0.5">IT System and Business Development</p>
                 </div>
               </div>
-              <span class="self-start sm:shrink-0 inline-flex items-center gap-2 text-xs font-medium text-slate-300 bg-slate-900/60 border border-slate-700 rounded-full px-3 py-1.5 whitespace-nowrap"><i class="far fa-calendar text-slate-500"></i><span data-id="Oktober 2026 – Sekarang">October 2026 – Present</span></span>
+              <span class="self-start sm:shrink-0 inline-flex items-center gap-2 text-xs font-medium text-slate-300 bg-slate-900/60 border border-slate-700 rounded-full px-3 py-1.5 whitespace-nowrap"><i class="far fa-calendar text-slate-500"></i><span data-id="Oktober 2026 – Desember 2026 · Kontrak">October 2026 – December 2026 · Contract</span></span>
             </div>
             <ul class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-2.5">
               <li class="flex items-start gap-2.5">
@@ -405,41 +385,41 @@
 
         <!-- PT Nawasena Nusantara Teknologi -->
         <div class="relative pl-10 md:pl-14 group">
-          <span class="absolute left-[7px] md:left-[11px] top-8 w-4 h-4 rounded-full bg-purple-500 ring-4 ring-slate-900"></span>
-          <div class="bg-slate-800/40 backdrop-blur-sm border border-slate-700/60 rounded-2xl p-6 md:p-7 group-hover:border-purple-500/40 transition-colors duration-300">
+          <span class="absolute left-[7px] md:left-[11px] top-8 w-4 h-4 rounded-full bg-amber-500 ring-4 ring-slate-900"></span>
+          <div class="bg-slate-800/40 border border-slate-700/60 rounded-2xl p-6 md:p-7 group-hover:border-amber-500/40 transition-colors duration-300">
             <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3 mb-5">
               <div class="flex items-start gap-4">
-                <div class="w-11 h-11 rounded-xl bg-purple-500/10 border border-purple-500/20 flex items-center justify-center text-purple-400 shrink-0">
+                <div class="w-11 h-11 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-400 shrink-0">
                   <i class="fas fa-briefcase"></i>
                 </div>
                 <div>
                   <div class="flex flex-wrap items-center gap-2">
                     <h3 class="text-lg md:text-xl font-bold text-white leading-snug">PT Nawasena Nusantara Teknologi</h3>
                   </div>
-                  <p class="text-purple-400 text-sm font-medium mt-0.5">Software Engineering Intern</p>
+                  <p class="text-amber-400 text-sm font-medium mt-0.5">Software Engineering Intern</p>
                 </div>
               </div>
               <span class="self-start sm:shrink-0 inline-flex items-center gap-2 text-xs font-medium text-slate-300 bg-slate-900/60 border border-slate-700 rounded-full px-3 py-1.5 whitespace-nowrap"><i class="far fa-calendar text-slate-500"></i><span data-id="Maret 2026 – September 2026">March 2026 – September 2026</span></span>
             </div>
             <ul class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-2.5">
               <li class="flex items-start gap-2.5">
-                <i class="fas fa-check text-purple-400 text-xs mt-1.5 shrink-0"></i>
+                <i class="fas fa-check text-amber-400 text-xs mt-1.5 shrink-0"></i>
                 <span class="text-slate-400 text-sm leading-relaxed" data-id="Memperbarui dan meningkatkan UI/UX website perusahaan dan klien menggunakan React.js dan Next.js untuk pengalaman pengguna yang lebih baik.">Updated and improved the UI/UX for company and client websites using React.js and Next.js to provide a better user experience.</span>
               </li>
               <li class="flex items-start gap-2.5">
-                <i class="fas fa-check text-purple-400 text-xs mt-1.5 shrink-0"></i>
+                <i class="fas fa-check text-amber-400 text-xs mt-1.5 shrink-0"></i>
                 <span class="text-slate-400 text-sm leading-relaxed" data-id="Mengembangkan fitur backend baru menggunakan Laravel, PostgreSQL, dan MySQL, serta aktif memperbaiki bug sistem berdasarkan masukan klien agar website tetap berjalan lancar.">Developed new backend features using Laravel, PostgreSQL, and MySQL, and actively fixed system bugs based on client feedback to keep the websites running smoothly.</span>
               </li>
               <li class="flex items-start gap-2.5">
-                <i class="fas fa-check text-purple-400 text-xs mt-1.5 shrink-0"></i>
+                <i class="fas fa-check text-amber-400 text-xs mt-1.5 shrink-0"></i>
                 <span class="text-slate-400 text-sm leading-relaxed" data-id="Membangun dan mengintegrasikan fitur pembuatan pembayaran QRIS dengan sistem harga dinamis untuk menangani nominal transaksi yang fleksibel.">Built and integrated a QRIS payment generation feature with a dynamic pricing system to handle flexible transaction amounts.</span>
               </li>
               <li class="flex items-start gap-2.5">
-                <i class="fas fa-check text-purple-400 text-xs mt-1.5 shrink-0"></i>
+                <i class="fas fa-check text-amber-400 text-xs mt-1.5 shrink-0"></i>
                 <span class="text-slate-400 text-sm leading-relaxed" data-id="Mengelola deployment website ke server production agar pembaruan sistem berjalan lancar dan aman.">Managed website deployments to the production server to ensure smooth and safe system updates.</span>
               </li>
               <li class="flex items-start gap-2.5">
-                <i class="fas fa-check text-purple-400 text-xs mt-1.5 shrink-0"></i>
+                <i class="fas fa-check text-amber-400 text-xs mt-1.5 shrink-0"></i>
                 <span class="text-slate-400 text-sm leading-relaxed" data-id="Berkolaborasi dengan tim developer menggunakan GitHub (pull dan merge kode ke production) serta melakukan manual QA testing pada kode anggota tim untuk memastikan semua fitur berfungsi dengan baik.">Collaborated with the developer team using GitHub (pulling and merging code to production) and performed manual QA testing on team members' code to ensure all features worked properly.</span>
               </li>
             </ul>
@@ -450,7 +430,7 @@
         <!-- Maritim Muda Nusantara -->
         <div class="relative pl-10 md:pl-14 group">
           <span class="absolute left-[7px] md:left-[11px] top-8 w-4 h-4 rounded-full bg-blue-500 ring-4 ring-slate-900"></span>
-          <div class="bg-slate-800/40 backdrop-blur-sm border border-slate-700/60 rounded-2xl p-6 md:p-7 group-hover:border-blue-500/40 transition-colors duration-300">
+          <div class="bg-slate-800/40 border border-slate-700/60 rounded-2xl p-6 md:p-7 group-hover:border-blue-500/40 transition-colors duration-300">
             <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3 mb-5">
               <div class="flex items-start gap-4">
                 <div class="w-11 h-11 rounded-xl bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-blue-400 shrink-0">
@@ -488,18 +468,18 @@
       <div class="flex items-center gap-3 mb-8">
         <i class="fas fa-people-group text-blue-400"></i>
         <h3 class="text-sm font-semibold uppercase tracking-[0.18em] text-slate-300" data-id="Organisasi &amp; Kegiatan">Organizations &amp; Events</h3>
-        <div class="flex-1 h-px bg-gradient-to-r from-slate-700 to-transparent"></div>
+        <div class="flex-1 h-px bg-slate-700/60"></div>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-        <div class="bg-slate-800/40 backdrop-blur-sm border border-slate-700/60 rounded-2xl p-6 hover:border-purple-500/40 transition-colors duration-300 flex flex-col">
+        <div class="bg-slate-800/40 border border-slate-700/60 rounded-2xl p-6 hover:border-amber-500/40 transition-colors duration-300 flex flex-col">
           <div class="flex items-start gap-4 mb-4">
-            <div class="w-10 h-10 rounded-xl bg-purple-500/10 border border-purple-500/20 flex items-center justify-center text-purple-400 shrink-0">
+            <div class="w-10 h-10 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-400 shrink-0">
               <i class="fas fa-laptop-code"></i>
             </div>
             <div class="min-w-0">
               <h3 class="text-base md:text-lg font-bold text-white leading-snug">International Nusantara Blue Entrepreneur Accelerator (IN-BLUE)</h3>
-              <p class="text-purple-400 text-sm font-medium mt-0.5" data-id="Tim IT Support">IT Support Team</p>
+              <p class="text-amber-400 text-sm font-medium mt-0.5" data-id="Tim IT Support">IT Support Team</p>
               <div class="flex flex-wrap gap-x-4 gap-y-1 mt-2 text-xs text-slate-500">
                 <span class="inline-flex items-center gap-1.5"><i class="far fa-calendar"></i><span>3 – 6 November 2025</span></span><span class="inline-flex items-center gap-1.5"><i class="fas fa-map-marker-alt text-slate-500"></i>Podomoro University, Jakarta</span>
               </div>
@@ -507,25 +487,25 @@
           </div>
             <ul class="grid grid-cols-1 gap-y-2.5">
               <li class="flex items-start gap-2.5">
-                <i class="fas fa-check text-purple-400 text-xs mt-1.5 shrink-0"></i>
+                <i class="fas fa-check text-amber-400 text-xs mt-1.5 shrink-0"></i>
                 <span class="text-slate-400 text-sm leading-relaxed" data-id="Bagian dari tim IT support yang bertanggung jawab memastikan seluruh sesi presentasi berjalan lancar.">Part of the IT support team responsible for ensuring all presentation sessions ran smoothly.</span>
               </li>
               <li class="flex items-start gap-2.5">
-                <i class="fas fa-check text-purple-400 text-xs mt-1.5 shrink-0"></i>
+                <i class="fas fa-check text-amber-400 text-xs mt-1.5 shrink-0"></i>
                 <span class="text-slate-400 text-sm leading-relaxed" data-id="Mengelola sistem presentasi hybrid (offline &amp; online melalui Zoom) serta memastikan koneksi dan tampilan berjalan baik.">Managed hybrid presentation systems (offline &amp; online via Zoom), ensuring proper connectivity and display.</span>
               </li>
               <li class="flex items-start gap-2.5">
-                <i class="fas fa-check text-purple-400 text-xs mt-1.5 shrink-0"></i>
+                <i class="fas fa-check text-amber-400 text-xs mt-1.5 shrink-0"></i>
                 <span class="text-slate-400 text-sm leading-relaxed" data-id="Memastikan mikrofon dan sistem audio berfungsi dengan baik selama acara.">Ensured microphone and audio systems functioned properly throughout the event.</span>
               </li>
               <li class="flex items-start gap-2.5">
-                <i class="fas fa-check text-purple-400 text-xs mt-1.5 shrink-0"></i>
+                <i class="fas fa-check text-amber-400 text-xs mt-1.5 shrink-0"></i>
                 <span class="text-slate-400 text-sm leading-relaxed" data-id="Membantu kegiatan dokumentasi selama acara.">Assisted in documentation activities during the event.</span>
               </li>
             </ul>
         </div>
 
-        <div class="bg-slate-800/40 backdrop-blur-sm border border-slate-700/60 rounded-2xl p-6 hover:border-blue-500/40 transition-colors duration-300 flex flex-col">
+        <div class="bg-slate-800/40 border border-slate-700/60 rounded-2xl p-6 hover:border-blue-500/40 transition-colors duration-300 flex flex-col">
           <div class="flex items-start gap-4 mb-4">
             <div class="w-10 h-10 rounded-xl bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-blue-400 shrink-0">
               <i class="fas fa-users"></i>
@@ -550,14 +530,14 @@
             </ul>
         </div>
 
-        <div class="bg-slate-800/40 backdrop-blur-sm border border-slate-700/60 rounded-2xl p-6 hover:border-purple-500/40 transition-colors duration-300 flex flex-col">
+        <div class="bg-slate-800/40 border border-slate-700/60 rounded-2xl p-6 hover:border-amber-500/40 transition-colors duration-300 flex flex-col">
           <div class="flex items-start gap-4 mb-4">
-            <div class="w-10 h-10 rounded-xl bg-purple-500/10 border border-purple-500/20 flex items-center justify-center text-purple-400 shrink-0">
+            <div class="w-10 h-10 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-400 shrink-0">
               <i class="fas fa-headset"></i>
             </div>
             <div class="min-w-0">
               <h3 class="text-base md:text-lg font-bold text-white leading-snug">International Blue Economist Certification Training Course – Batch 9</h3>
-              <p class="text-purple-400 text-sm font-medium mt-0.5" data-id="Staf Technical Support">Technical Support Staff</p>
+              <p class="text-amber-400 text-sm font-medium mt-0.5" data-id="Staf Technical Support">Technical Support Staff</p>
               <div class="flex flex-wrap gap-x-4 gap-y-1 mt-2 text-xs text-slate-500">
                 <span class="inline-flex items-center gap-1.5"><i class="far fa-calendar"></i><span>25 September 2025</span></span><span class="inline-flex items-center gap-1.5"><i class="fas fa-map-marker-alt text-slate-500"></i>Podomoro University, Indonesia</span>
               </div>
@@ -565,21 +545,21 @@
           </div>
             <ul class="grid grid-cols-1 gap-y-2.5">
               <li class="flex items-start gap-2.5">
-                <i class="fas fa-check text-purple-400 text-xs mt-1.5 shrink-0"></i>
+                <i class="fas fa-check text-amber-400 text-xs mt-1.5 shrink-0"></i>
                 <span class="text-slate-400 text-sm leading-relaxed" data-id="Bertugas sebagai staf technical support pada acara internasional yang dihadiri peserta lokal dan mancanegara.">Served as a technical support staff during an international event attended by both local and international participants.</span>
               </li>
               <li class="flex items-start gap-2.5">
-                <i class="fas fa-check text-purple-400 text-xs mt-1.5 shrink-0"></i>
+                <i class="fas fa-check text-amber-400 text-xs mt-1.5 shrink-0"></i>
                 <span class="text-slate-400 text-sm leading-relaxed" data-id="Memastikan konektivitas yang lancar antara peserta offline dan online selama presentasi hybrid.">Ensured smooth connectivity between offline and online participants during hybrid presentations.</span>
               </li>
               <li class="flex items-start gap-2.5">
-                <i class="fas fa-check text-purple-400 text-xs mt-1.5 shrink-0"></i>
+                <i class="fas fa-check text-amber-400 text-xs mt-1.5 shrink-0"></i>
                 <span class="text-slate-400 text-sm leading-relaxed" data-id="Mengelola materi presentasi dan sistem audio, serta memastikan komunikasi antara pembicara dan peserta lintas platform berjalan lancar.">Managed presentation materials, audio systems, and ensured seamless communication between speakers and participants across platforms.</span>
               </li>
             </ul>
         </div>
 
-        <div class="bg-slate-800/40 backdrop-blur-sm border border-slate-700/60 rounded-2xl p-6 hover:border-blue-500/40 transition-colors duration-300 flex flex-col">
+        <div class="bg-slate-800/40 border border-slate-700/60 rounded-2xl p-6 hover:border-blue-500/40 transition-colors duration-300 flex flex-col">
           <div class="flex items-start gap-4 mb-4">
             <div class="w-10 h-10 rounded-xl bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-blue-400 shrink-0">
               <i class="fas fa-bullhorn"></i>
@@ -616,13 +596,13 @@
     <div class="container mx-auto px-6">
       <div class="text-center mb-16">
         <h2 class="text-3xl md:text-4xl font-bold text-white mb-4" data-id="Lisensi &amp;amp; &lt;span class=&quot;text-white&quot;&gt;Sertifikasi&lt;/span&gt;">Licenses &amp; <span class="text-white">Certifications</span></h2>
-        <div class="w-20 h-1 bg-gradient-to-r from-blue-500 to-purple-500 mx-auto rounded-full"></div>
+        <div class="w-20 h-1 bg-amber-400 mx-auto rounded-full"></div>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
 
         <!-- Card 1: Junior Web Programmer -->
-        <div class="bg-slate-800/40 backdrop-blur-sm border border-slate-700 p-8 rounded-2xl group hover:-translate-y-2 hover:border-blue-500/50 hover:shadow-[0_10px_30px_rgba(59,130,246,0.15)] transition-all duration-300 flex flex-col">
+        <div class="bg-slate-800/40 border border-slate-700 p-8 rounded-2xl group hover:-translate-y-2 hover:border-blue-500/50 hover:shadow-[0_10px_30px_rgba(59,130,246,0.15)] transition-all duration-300 flex flex-col">
           <div class="w-16 h-16 bg-blue-500/10 rounded-2xl flex items-center justify-center mb-6 border border-blue-500/20 group-hover:bg-blue-500/20 transition-colors">
             <i class="fas fa-award text-3xl text-blue-400"></i>
           </div>
@@ -653,38 +633,38 @@
         </div>
 
         <!-- Card 2: English Language Proficiency Test (ELPT) -->
-        <div class="bg-slate-800/40 backdrop-blur-sm border border-slate-700 p-8 rounded-2xl group hover:-translate-y-2 hover:border-purple-500/50 hover:shadow-[0_10px_30px_rgba(168,85,247,0.15)] transition-all duration-300 flex flex-col">
-          <div class="w-16 h-16 bg-purple-500/10 rounded-2xl flex items-center justify-center mb-6 border border-purple-500/20 group-hover:bg-purple-500/20 transition-colors">
-            <i class="fas fa-language text-3xl text-purple-400"></i>
+        <div class="bg-slate-800/40 border border-slate-700 p-8 rounded-2xl group hover:-translate-y-2 hover:border-amber-500/50 hover:shadow-[0_10px_30px_rgba(245,158,11,0.15)] transition-all duration-300 flex flex-col">
+          <div class="w-16 h-16 bg-amber-500/10 rounded-2xl flex items-center justify-center mb-6 border border-amber-500/20 group-hover:bg-amber-500/20 transition-colors">
+            <i class="fas fa-language text-3xl text-amber-400"></i>
           </div>
 
           <h3 class="text-xl font-bold text-white mb-2 leading-snug">English Language Proficiency Test (ELPT)</h3>
           <p class="text-slate-400 text-sm mb-1">UPA Bahasa UPN "Veteran" Jakarta</p>
-          <p class="text-purple-400 font-semibold text-sm mb-2" data-id="Terbit Jun 2026">Issued Jun 2026</p>
+          <p class="text-amber-400 font-semibold text-sm mb-2" data-id="Terbit Jun 2026">Issued Jun 2026</p>
           <p class="text-slate-500 text-xs mb-6 break-all" data-id="ID Kredensial: ELPT/TPT02-03033/ANO: AN03/1787">Credential ID: ELPT/TPT02-03033/ANO: AN03/1787</p>
 
           <ul class="space-y-3 mb-8 flex-grow">
             <li class="flex items-start gap-3">
-              <i class="fas fa-angle-right text-purple-500 mt-1 shrink-0"></i>
+              <i class="fas fa-angle-right text-amber-500 mt-1 shrink-0"></i>
               <span class="text-slate-400 text-sm leading-relaxed" data-id="Meraih skor total 450">Achieved a total score of 450</span>
             </li>
             <li class="flex items-start gap-3">
-              <i class="fas fa-angle-right text-purple-500 mt-1 shrink-0"></i>
+              <i class="fas fa-angle-right text-amber-500 mt-1 shrink-0"></i>
               <span class="text-slate-400 text-sm leading-relaxed">Listening 46 · Structure 44 · Reading 45</span>
             </li>
             <li class="flex items-start gap-3">
-              <i class="fas fa-angle-right text-purple-500 mt-1 shrink-0"></i>
+              <i class="fas fa-angle-right text-amber-500 mt-1 shrink-0"></i>
               <span class="text-slate-400 text-sm leading-relaxed" data-id="Menyelesaikan kursus persiapan selama 48 jam">Completed a 48-hour preparation course</span>
             </li>
           </ul>
 
-          <a href="https://drive.google.com/drive/folders/1vHGbecjRs6w9hrKBh9CjdbXK6wfZQCjc?usp=drive_link" target="_blank" class="mt-auto block text-center py-3 px-4 border border-purple-500/50 text-purple-400 font-medium rounded-xl hover:bg-purple-500 hover:text-white transition-all duration-300" data-id="Lihat Sertifikat">
+          <a href="https://drive.google.com/drive/folders/1vHGbecjRs6w9hrKBh9CjdbXK6wfZQCjc?usp=drive_link" target="_blank" class="mt-auto block text-center py-3 px-4 border border-amber-500/50 text-amber-400 font-medium rounded-xl hover:bg-amber-500 hover:text-white transition-all duration-300" data-id="Lihat Sertifikat">
             Show Credential
           </a>
         </div>
 
         <!-- Card 3: AI Productivity and AI API Integration for Developers -->
-        <div class="bg-slate-800/40 backdrop-blur-sm border border-slate-700 p-8 rounded-2xl group hover:-translate-y-2 hover:border-blue-500/50 hover:shadow-[0_10px_30px_rgba(59,130,246,0.15)] transition-all duration-300 flex flex-col">
+        <div class="bg-slate-800/40 border border-slate-700 p-8 rounded-2xl group hover:-translate-y-2 hover:border-blue-500/50 hover:shadow-[0_10px_30px_rgba(59,130,246,0.15)] transition-all duration-300 flex flex-col">
           <div class="w-16 h-16 bg-blue-500/10 rounded-2xl flex items-center justify-center mb-6 border border-blue-500/20 group-hover:bg-blue-500/20 transition-colors">
             <i class="fas fa-robot text-3xl text-blue-400"></i>
           </div>
@@ -715,37 +695,37 @@
         </div>
 
         <!-- Card 4: Data Classification and Summarization Using IBM Granite -->
-        <div class="bg-slate-800/40 backdrop-blur-sm border border-slate-700 p-8 rounded-2xl group hover:-translate-y-2 hover:border-purple-500/50 hover:shadow-[0_10px_30px_rgba(168,85,247,0.15)] transition-all duration-300 flex flex-col">
-          <div class="w-16 h-16 bg-purple-500/10 rounded-2xl flex items-center justify-center mb-6 border border-purple-500/20 group-hover:bg-purple-500/20 transition-colors">
-            <i class="fas fa-database text-3xl text-purple-400"></i>
+        <div class="bg-slate-800/40 border border-slate-700 p-8 rounded-2xl group hover:-translate-y-2 hover:border-amber-500/50 hover:shadow-[0_10px_30px_rgba(245,158,11,0.15)] transition-all duration-300 flex flex-col">
+          <div class="w-16 h-16 bg-amber-500/10 rounded-2xl flex items-center justify-center mb-6 border border-amber-500/20 group-hover:bg-amber-500/20 transition-colors">
+            <i class="fas fa-database text-3xl text-amber-400"></i>
           </div>
 
           <h3 class="text-xl font-bold text-white mb-2 leading-snug">Data Classification and Summarization Using IBM Granite</h3>
           <p class="text-slate-400 text-sm mb-1">IBM SkillsBuild</p>
-          <p class="text-purple-400 font-semibold text-sm mb-6" data-id="Terbit Okt 2025">Issued Oct 2025</p>
+          <p class="text-amber-400 font-semibold text-sm mb-6" data-id="Terbit Okt 2025">Issued Oct 2025</p>
 
           <ul class="space-y-3 mb-8 flex-grow">
             <li class="flex items-start gap-3">
-              <i class="fas fa-angle-right text-purple-500 mt-1 shrink-0"></i>
+              <i class="fas fa-angle-right text-amber-500 mt-1 shrink-0"></i>
               <span class="text-slate-400 text-sm leading-relaxed" data-id="Menyelesaikan pelatihan teknik klasifikasi dan peringkasan data menggunakan IBM Granite">Completed training on data classification and summarization techniques using IBM Granite</span>
             </li>
             <li class="flex items-start gap-3">
-              <i class="fas fa-angle-right text-purple-500 mt-1 shrink-0"></i>
+              <i class="fas fa-angle-right text-amber-500 mt-1 shrink-0"></i>
               <span class="text-slate-400 text-sm leading-relaxed" data-id="Berfokus pada pemahaman alur pemrosesan data">Focused on understanding data processing workflows</span>
             </li>
             <li class="flex items-start gap-3">
-              <i class="fas fa-angle-right text-purple-500 mt-1 shrink-0"></i>
+              <i class="fas fa-angle-right text-amber-500 mt-1 shrink-0"></i>
               <span class="text-slate-400 text-sm leading-relaxed" data-id="Mengembangkan kemampuan dasar analisis data">Developed skills in data analysis basics</span>
             </li>
           </ul>
 
-          <a href="https://www.credly.com/badges/b01761cd-7a97-4a71-bbbb-1564be012c08/linked_in_profile" target="_blank" class="mt-auto block text-center py-3 px-4 border border-purple-500/50 text-purple-400 font-medium rounded-xl hover:bg-purple-500 hover:text-white transition-all duration-300" data-id="Lihat Sertifikat">
+          <a href="https://www.credly.com/badges/b01761cd-7a97-4a71-bbbb-1564be012c08/linked_in_profile" target="_blank" class="mt-auto block text-center py-3 px-4 border border-amber-500/50 text-amber-400 font-medium rounded-xl hover:bg-amber-500 hover:text-white transition-all duration-300" data-id="Lihat Sertifikat">
             Show Credential
           </a>
         </div>
 
         <!-- Card 5: Meta Certified Digital Marketing Associate -->
-        <div class="bg-slate-800/40 backdrop-blur-sm border border-slate-700 p-8 rounded-2xl group hover:-translate-y-2 hover:border-blue-500/50 hover:shadow-[0_10px_30px_rgba(59,130,246,0.15)] transition-all duration-300 flex flex-col">
+        <div class="bg-slate-800/40 border border-slate-700 p-8 rounded-2xl group hover:-translate-y-2 hover:border-blue-500/50 hover:shadow-[0_10px_30px_rgba(59,130,246,0.15)] transition-all duration-300 flex flex-col">
           <div class="w-16 h-16 bg-blue-500/10 rounded-2xl flex items-center justify-center mb-6 border border-blue-500/20 group-hover:bg-blue-500/20 transition-colors">
             <i class="fas fa-bullhorn text-3xl text-blue-400"></i>
           </div>
@@ -785,13 +765,41 @@
     <div class="container mx-auto px-6">
       <div class="text-center mb-16">
         <h2 class="text-3xl md:text-4xl font-bold text-white mb-4" data-id="Proyek &lt;span class=&quot;text-white&quot;&gt;Saya&lt;/span&gt;">My <span class="text-white">Projects</span></h2>
-        <div class="w-20 h-1 bg-gradient-to-r from-blue-500 to-purple-500 mx-auto rounded-full"></div>
+        <div class="w-20 h-1 bg-amber-400 mx-auto rounded-full"></div>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <!-- Project: Tianlala ERP (PT UMC Karya Sehat Managemen) -->
+        <div class="bg-slate-800/40 border border-slate-700/50 rounded-2xl overflow-hidden flex flex-col group hover:-translate-y-2 hover:border-yellow-500/50 hover:shadow-[0_10px_30px_rgba(234,179,8,0.15)] transition-all duration-300 relative">
+          <a href="https://dev.pastigrup.co.id/" target="_blank" rel="noopener" class="flex flex-col flex-grow outline-none focus:ring-2 focus:ring-yellow-500">
+            <div class="h-48 overflow-hidden relative">
+              <img src="img/tianlala.png" alt="Tianlala ERP login page" class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+              <div class="absolute inset-0 bg-slate-900/20 group-hover:bg-transparent transition-colors"></div>
+            </div>
+            <div class="p-6 flex flex-col flex-grow">
+              <div class="flex flex-wrap gap-2 mb-3">
+                <span class="rounded-full bg-yellow-500/20 text-yellow-400 text-[10px] font-semibold px-3 py-1 tracking-wider uppercase border border-yellow-500/20">ERP</span>
+                <span class="rounded-full bg-yellow-500/20 text-yellow-400 text-[10px] font-semibold px-3 py-1 tracking-wider uppercase border border-yellow-500/20">React</span>
+                <span class="rounded-full bg-yellow-500/20 text-yellow-400 text-[10px] font-semibold px-3 py-1 tracking-wider uppercase border border-yellow-500/20">Express</span>
+                <span class="rounded-full bg-yellow-500/20 text-yellow-400 text-[10px] font-semibold px-3 py-1 tracking-wider uppercase border border-yellow-500/20">PostgreSQL</span>
+              </div>
+              <h3 class="text-xl font-bold text-white mb-2 group-hover:text-yellow-400 transition-colors">Tianlala ERP</h3>
+              <p class="text-slate-400 text-sm leading-relaxed flex-grow" data-id="Platform ERP internal multi-outlet yang saya bangun dari nol selama kontrak 3 bulan di PT UMC Karya Sehat Managemen: absensi GPS dengan deteksi shift otomatis, stok bahan baku, integrasi penjualan POS, dan modul akuntansi bergaya Accurate (jurnal, aset tetap, laporan keuangan, tutup buku).">An internal multi-outlet ERP platform I built from scratch during a 3-month contract at PT UMC Karya Sehat Managemen: GPS attendance with automatic shift detection, raw-material inventory, POS sales integration, and an Accurate-style accounting module (journals, fixed assets, financial statements, period closing).</p>
+            </div>
+          </a>
+          <div class="px-6 pb-6 mt-auto">
+            <div class="pt-4 border-t border-slate-700/50 flex flex-wrap items-center gap-x-5 gap-y-2">
+              <a href="https://dev.pastigrup.co.id/" target="_blank" rel="noopener" class="text-slate-300 hover:text-yellow-400 text-sm font-medium transition-colors flex items-center gap-2 relative z-10">
+                <i class="fas fa-external-link-alt text-base"></i> <span data-id="Lihat Situs">View Site</span>
+              </a>
+              <span class="w-full text-slate-500 text-xs italic" data-id="Sistem internal perusahaan · perlu login.">Internal company system · login required.</span>
+            </div>
+          </div>
+        </div>
 
         <!-- Project: TextBrush -->
-        <div class="bg-slate-800/40 backdrop-blur-sm border border-slate-700/50 rounded-2xl overflow-hidden flex flex-col group hover:-translate-y-2 hover:border-pink-500/50 hover:shadow-[0_10px_30px_rgba(236,72,153,0.15)] transition-all duration-300 relative">
+        <div class="bg-slate-800/40 border border-slate-700/50 rounded-2xl overflow-hidden flex flex-col group hover:-translate-y-2 hover:border-pink-500/50 hover:shadow-[0_10px_30px_rgba(236,72,153,0.15)] transition-all duration-300 relative">
           <a href="https://textbrush-liard.vercel.app/" target="_blank" class="flex flex-col flex-grow outline-none focus:ring-2 focus:ring-pink-500">
             <div class="h-48 overflow-hidden relative">
               <img src="img/textbrush.png" alt="TextBrush photo editor" class="w-full h-full object-cover object-left-top transition-transform duration-500 group-hover:scale-105" />
@@ -816,7 +824,7 @@
         </div>
 
         <!-- Project: My Invitation -->
-        <div class="bg-slate-800/40 backdrop-blur-sm border border-slate-700/50 rounded-2xl overflow-hidden flex flex-col group hover:-translate-y-2 hover:border-amber-500/50 hover:shadow-[0_10px_30px_rgba(245,158,11,0.15)] transition-all duration-300 relative">
+        <div class="bg-slate-800/40 border border-slate-700/50 rounded-2xl overflow-hidden flex flex-col group hover:-translate-y-2 hover:border-amber-500/50 hover:shadow-[0_10px_30px_rgba(245,158,11,0.15)] transition-all duration-300 relative">
           <a href="https://invitation-cyan-rho.vercel.app/#/u/valerie-adrian?preview=1&to=Tamu%20Undangan" target="_blank" class="flex flex-col flex-grow outline-none focus:ring-2 focus:ring-amber-500">
             <div class="h-48 overflow-hidden relative">
               <img src="img/invitation.jpg" alt="Sample wedding invitation made with My Invitation" class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
@@ -845,7 +853,7 @@
         </div>
 
         <!-- Project 1: Financial Management Website -->
-        <div class="bg-slate-800/40 backdrop-blur-sm border border-slate-700/50 rounded-2xl overflow-hidden flex flex-col group hover:-translate-y-2 hover:border-blue-500/50 hover:shadow-[0_10px_30px_rgba(59,130,246,0.15)] transition-all duration-300 relative">
+        <div class="bg-slate-800/40 border border-slate-700/50 rounded-2xl overflow-hidden flex flex-col group hover:-translate-y-2 hover:border-blue-500/50 hover:shadow-[0_10px_30px_rgba(59,130,246,0.15)] transition-all duration-300 relative">
           <a href="https://manajemen-keuangan-app.vercel.app" target="_blank" class="flex flex-col flex-grow outline-none focus:ring-2 focus:ring-blue-500">
             <div class="h-48 overflow-hidden relative">
               <img src="img/money.png" alt="Financial Management Website" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
@@ -870,7 +878,7 @@
 
 
         <!-- Project 3: Chatbot -->
-        <div class="bg-slate-800/40 backdrop-blur-sm border border-slate-700/50 rounded-2xl overflow-hidden flex flex-col group hover:-translate-y-2 hover:border-blue-500/50 hover:shadow-[0_10px_30px_rgba(59,130,246,0.15)] transition-all duration-300 relative">
+        <div class="bg-slate-800/40 border border-slate-700/50 rounded-2xl overflow-hidden flex flex-col group hover:-translate-y-2 hover:border-blue-500/50 hover:shadow-[0_10px_30px_rgba(59,130,246,0.15)] transition-all duration-300 relative">
           <a href="https://chatboot-gemini.vercel.app/" target="_blank" class="flex flex-col flex-grow outline-none focus:ring-2 focus:ring-blue-500">
             <div class="h-48 overflow-hidden relative">
               <img src="img/Chatbot.png" alt="Chatbot" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
@@ -892,17 +900,17 @@
         </div>
 
         <!-- Project 4: Pendaftaran PRA-TA D3 SI UPNVJ -->
-        <div class="bg-slate-800/40 backdrop-blur-sm border border-slate-700/50 rounded-2xl overflow-hidden flex flex-col group hover:-translate-y-2 hover:border-purple-500/50 hover:shadow-[0_10px_30px_rgba(168,85,247,0.15)] transition-all duration-300 relative">
-          <a href="https://website-tugasakhir.vercel.app/" target="_blank" class="flex flex-col flex-grow outline-none focus:ring-2 focus:ring-purple-500">
+        <div class="bg-slate-800/40 border border-slate-700/50 rounded-2xl overflow-hidden flex flex-col group hover:-translate-y-2 hover:border-amber-500/50 hover:shadow-[0_10px_30px_rgba(245,158,11,0.15)] transition-all duration-300 relative">
+          <a href="https://website-tugasakhir.vercel.app/" target="_blank" class="flex flex-col flex-grow outline-none focus:ring-2 focus:ring-amber-500">
             <div class="h-48 overflow-hidden relative">
               <img src="img/fik.webp" alt="Pendaftaran PRA-TA" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
               <div class="absolute inset-0 bg-slate-900/20 group-hover:bg-transparent transition-colors"></div>
             </div>
             <div class="p-6 flex flex-col flex-grow">
               <div class="flex gap-2 mb-3">
-                <span class="rounded-full bg-purple-500/20 text-purple-400 text-[10px] font-semibold px-3 py-1 tracking-wider uppercase border border-purple-500/20">Web App</span>
+                <span class="rounded-full bg-amber-500/20 text-amber-400 text-[10px] font-semibold px-3 py-1 tracking-wider uppercase border border-amber-500/20">Web App</span>
               </div>
-              <h3 class="text-xl font-bold text-white mb-2 group-hover:text-purple-400 transition-colors">Pendaftaran PRA-TA D3 SI UPNVJ</h3>
+              <h3 class="text-xl font-bold text-white mb-2 group-hover:text-amber-400 transition-colors">Pendaftaran PRA-TA D3 SI UPNVJ</h3>
               <p class="text-slate-400 text-sm leading-relaxed flex-grow" data-id="Platform pendaftaran Pra-Tugas Akhir untuk mahasiswa D3 Sistem Informasi.">System registration platform for Pre-Final Project students of Diploma Information Systems.</p>
             </div>
           </a>
@@ -921,14 +929,14 @@
        CONTACT SECTION
   =============================================== -->
   <section id="contact" class="py-24 text-slate-300">
-    <div class="container mx-auto px-6 max-w-5xl">
+    <div class="container mx-auto px-6">
       <div class="text-center mb-16">
         <h2 class="text-3xl md:text-4xl font-bold text-white mb-4" data-id="Mari &lt;span class=&quot;text-white&quot;&gt;Terhubung&lt;/span&gt;">Let's <span class="text-white">Connect</span></h2>
-        <div class="w-20 h-1 bg-gradient-to-r from-blue-500 to-purple-500 mx-auto rounded-full mb-6"></div>
+        <div class="w-20 h-1 bg-amber-400 mx-auto rounded-full mb-6"></div>
         <p class="text-slate-400" data-id="Punya pertanyaan atau ingin bekerja sama? Silakan kirim pesan!">Have a question or want to work together? Feel free to drop a message!</p>
       </div>
 
-      <div class="bg-slate-800/40 backdrop-blur-sm border border-slate-700/50 rounded-2xl overflow-hidden flex flex-col md:flex-row">
+      <div class="bg-slate-800/40 border border-slate-700/50 rounded-2xl overflow-hidden flex flex-col md:flex-row">
         
         <!-- Contact Information -->
         <div class="w-full md:w-5/12 p-8 md:p-10 flex flex-col justify-between">
@@ -950,7 +958,7 @@
               </div>
 
               <div class="flex items-center gap-4">
-                <div class="w-12 h-12 bg-purple-500/10 border border-purple-500/20 rounded-xl flex items-center justify-center text-purple-400 shrink-0">
+                <div class="w-12 h-12 bg-amber-500/10 border border-amber-500/20 rounded-xl flex items-center justify-center text-amber-400 shrink-0">
                   <i class="fas fa-map-marker-alt text-lg"></i>
                 </div>
                 <div>
@@ -989,7 +997,7 @@
               </div>
               <div>
                 <label for="email" class="block text-xs font-medium text-slate-400 mb-2" data-id="Email Anda">Your Email</label>
-                <input type="email" id="email" name="email" placeholder="john@example.com" class="w-full bg-transparent border border-slate-700 rounded-xl px-4 py-3 text-slate-300 placeholder-slate-600 focus:outline-none focus:border-purple-500 focus:ring-1 focus:ring-purple-500 transition-colors" required>
+                <input type="email" id="email" name="email" placeholder="john@example.com" class="w-full bg-transparent border border-slate-700 rounded-xl px-4 py-3 text-slate-300 placeholder-slate-600 focus:outline-none focus:border-amber-500 focus:ring-1 focus:ring-amber-500 transition-colors" required>
               </div>
             </div>
 
@@ -1000,10 +1008,10 @@
 
             <div class="mb-6">
               <label for="message" class="block text-xs font-medium text-slate-400 mb-2" data-id="Pesan">Message</label>
-              <textarea id="message" name="message" placeholder="Write your message here..." data-id-placeholder="Tulis pesan Anda di sini..." rows="4" class="w-full bg-transparent border border-slate-700 rounded-xl px-4 py-3 text-slate-300 placeholder-slate-600 focus:outline-none focus:border-purple-500 focus:ring-1 focus:ring-purple-500 transition-colors resize-none" required></textarea>
+              <textarea id="message" name="message" placeholder="Write your message here..." data-id-placeholder="Tulis pesan Anda di sini..." rows="4" class="w-full bg-transparent border border-slate-700 rounded-xl px-4 py-3 text-slate-300 placeholder-slate-600 focus:outline-none focus:border-amber-500 focus:ring-1 focus:ring-amber-500 transition-colors resize-none" required></textarea>
             </div>
 
-            <button type="submit" id="submitBtn" class="w-full bg-gradient-to-r from-blue-500 to-purple-600 text-white font-bold py-3.5 px-6 rounded-xl hover:shadow-[0_10px_20px_rgba(168,85,247,0.3)] transition-all duration-300 flex justify-center items-center gap-2 group">
+            <button type="submit" id="submitBtn" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3.5 px-6 rounded-xl transition-all duration-300 flex justify-center items-center gap-2 group">
               <span id="submitLabel" data-id="Kirim Pesan">Send Message</span>
               <i class="fas fa-paper-plane group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform"></i>
             </button>

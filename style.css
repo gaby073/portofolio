@@ -12,16 +12,33 @@ html {
 }
 
 body {
-  background: linear-gradient(135deg, #0f172a 0%, #1e293b 25%, #334155 50%, #475569 75%, #64748b 100%);
+  background: #0f172a;
   color: #fff;
   min-height: 100vh;
 }
 
 .container {
-  width: 90%;
+  width: 100%;
   max-width: 1100px;
   margin: auto;
   padding: 20px 0;
+}
+
+/* Lebar konten seragam untuk semua section (menang atas .container bawaan Tailwind) */
+body .container {
+  width: 100%;
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+@media (min-width: 1024px) {
+  body .container {
+    padding-left: 40px;
+    padding-right: 40px;
+  }
 }
 
 /* --- HEADER --- */
@@ -85,7 +102,7 @@ nav .btn {
 }
 
 .lang-switch button.active {
-  background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+  background: #3b82f6;
   color: #fff;
 }
 
@@ -128,7 +145,7 @@ nav .btn {
 
 
 .hero-text {
-  max-width: 600px;
+  max-width: none;
 }
 
 .hero-text h2 {
@@ -197,7 +214,7 @@ nav .btn {
 }
 
 .about-text {
-  max-width: 600px;
+  max-width: none;
 }
 
 .about-text h3 {
@@ -533,7 +550,6 @@ body {
   background: #0f172a;
   color: #f1f5f9;
   font-family: 'Segoe UI', sans-serif;
-  padding: 20px;
 }
 
 .project-container {
